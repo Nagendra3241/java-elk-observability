@@ -1,0 +1,14 @@
+filebeat.inputs:
+- type: log
+  enabled: true
+  paths:
+    - /home/ubuntu/app.log
+
+  fields:
+    app: java-app
+    environment: dev
+
+output.logstash:
+  hosts: ["<ELK_SERVER_IP>:5044"]
+
+logging.level: info

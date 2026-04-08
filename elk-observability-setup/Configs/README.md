@@ -1,0 +1,1 @@
+Note: These configuration files are for reference. Actual configs should be placed in /etc/<service>/ paths on the server.
